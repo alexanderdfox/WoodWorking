@@ -11,9 +11,12 @@ A prototype web application for designing, planning, and building woodworking pr
 - Auto-calculate wood dimensions, quantities, and cut sequences
 
 ### 🥽 AR Visualization
-- Preview completed projects in different environments
-- Visualize projects in your space (prototype interface)
-- Environment selection (home, temple, workshop, garden)
+- **Marker-based AR** using AR.js and A-Frame
+- Real-time 3D model visualization in your space
+- Camera-based tracking with Hiro marker pattern
+- Adjustable scale controls
+- 3D geometries for each project type (box, cylinder, etc.)
+- Works on mobile devices with camera access
 
 ### 📖 Scripture Integration
 - Relevant Bible verses for each project

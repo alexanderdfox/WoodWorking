@@ -117,6 +117,145 @@
   position: relative;
 }
 
+.ar-scene-container {
+  width: 100%;
+  height: 100%;
+  min-height: 600px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ar-scene-container a-scene {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.ar-warning {
+  background: rgba(255, 193, 7, 0.2);
+  border: 2px solid #FF9800;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  color: #8B4E3F;
+}
+
+.marker-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(139, 111, 71, 0.2);
+  border-radius: 12px;
+  border: 2px solid #8B6F47;
+}
+
+.marker-info h3 {
+  color: #F5E6D3;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.marker-info p {
+  color: #D4C5A9;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.marker-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #8B6F47;
+  color: #F5E6D3;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.marker-link:hover {
+  background: #6B4E2F;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.scale-control {
+  margin-bottom: 1rem;
+}
+
+.scale-control label {
+  display: block;
+  color: #2C1810;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.scale-slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(139, 111, 71, 0.3);
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.scale-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #8B6F47;
+  cursor: pointer;
+}
+
+.scale-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #8B6F47;
+  cursor: pointer;
+  border: none;
+}
+
+.ar-notice {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(255, 193, 7, 0.2);
+  border-left: 3px solid #FF9800;
+  border-radius: 4px;
+  color: #4A3520;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ar-instructions-card {
+  background: rgba(139, 111, 71, 0.2);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #8B6F47;
+  margin-top: 1rem;
+}
+
+.ar-instructions-card h4 {
+  color: #2C1810;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.ar-instructions-card ol {
+  color: #4A3520;
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.ar-instructions-card li {
+  margin: 0.5rem 0;
+}
+
+.ar-toggle-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 .ar-camera-view {
   height: 100%;
   background: linear-gradient(135deg, #87CEEB 0%, #98D8C8 100%);
